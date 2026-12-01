@@ -4,7 +4,7 @@
         "title": "Pong U",
         "author": "SpookScoop93",
         "category": "game",
-        "version": "1.4",
+        "version": "5.00",
         "url": "https://github.com/youdontknowmeaf/pong-sdl1.2",
         "license": "GPLv3",
         "description": "1979 pong but worse!",
@@ -25,10 +25,10 @@
             "dest": "/wiiu/apps/PongU/pong_u.rpx"
         },
         {
-            "url": "https://github.com/youdontknowmeaf/pong-sdl1.2/releases/download/1.4/pong_u.wuhb",
+            "url": "https://github.com/youdontknowmeaf/pong-sdl1.2/releases/download/v5.00/pong_u.wuhb",
             "type": "update",
             "dest": "/wiiu/apps/PongU/pong_u.wuhb"
         }
     ],
-    "changelog": "Initial release of pong_u.wuhb"
+    "changelog": "v5.00\\nReformated the whole codebase so might as well rewrite this!\\n\\nWhich file for which OS?\\n- Pong - 3DS.3dsx for Nintendo 3DS/New 3DS\\n- Pong - Dreamcast Debug.elf for Dreamcast emulator (only)\\n- Pong - Dreamcast_Disc1_sd.cdi for burning a disc for a genuine Dreamcast\\n- Pong - PS2 (Incomplete).elf for a PS2 (Tho there's no input)\\n- Pong - PSP.zip for the Playstation Portable\\n- pong_u.- for the WiiU, tho I recommend just installing via 4TU Homebrew Store\\n- Pong - UNIX.out for Linux\\n- Pong - Vita.vpk for PS Vita (Not PSTV)\\n- Pong - Wii.tar for Nintendo Wii\\n- Pong - Win32 (Dynamic).zip is dynamic windows (8.1+)\\n- Pong - WinNT.exe is static for windows (NT4.0+)\\n- xenon.elf for Xbox 360 XeLL\\n\\nInitial release of pong_u.wuhb"
 }
