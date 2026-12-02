@@ -4,7 +4,7 @@
         "title": "ReefLatte",
         "author": "Ben Lawrence",
         "category": "aroma",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "url": "https://github.com/bentheminernz/reeflatte",
         "license": "MIT",
         "description": "Discord RPC without a computer!",
@@ -13,7 +13,7 @@
     "assets": [
         {
             "type": "update",
-            "url": "https://github.com/Bentheminernz/ReefLatte/releases/download/1.0.0/ReefLatte.wps",
+            "url": "https://github.com/Bentheminernz/ReefLatte/releases/download/1.1.0/ReefLatte.wps",
             "dest": "/wiiu/environments/aroma/plugins/ReefLatte.wps"
         },
         {
@@ -25,5 +25,5 @@
             "url": "screen.png"
         }
     ],
-    "changelog": ""
+    "changelog": "v1.1.0\\n"
 }
