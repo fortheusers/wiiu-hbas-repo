@@ -1,0 +1,29 @@
+{
+    "package": "FiveNightsatEdwards",
+    "info": {
+        "title": "Five Nights at Edward's ",
+        "author": "Edward's Province",
+        "category": "game",
+        "version": "0.9.1",
+        "url": "https://github.com/Alex347XD/Five-Nights-at-Edward-s-U",
+        "license": "All Rights Reserved",
+        "description": "FNaF fan-game for the Wii U!",
+        "details": "Survive five terrifying nights as a security guard at an abandoned theme park filled with mysterious animatronics. Monitor the cameras, manage your power, and uncover the dark secrets behind Edward and his friends before it's too late."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/Alex347XD/Five-Nights-at-Edward-s-U/releases/download/v0.9.1/FNaE_U.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/FiveNightsatEdwards/FNaE_U.wuhb"
+        }
+    ],
+    "changelog": ""
+}
