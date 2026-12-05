@@ -1,0 +1,24 @@
+{
+    "package": "WiiDrop",
+    "info": {
+        "title": "WiiDrop",
+        "author": "Jasifryx",
+        "category": "tool",
+        "version": "1.0.0",
+        "url": "https://github.com/Jasifryx/wiidrop",
+        "license": "GPLv3",
+        "description": "Download and install your own backups",
+        "details": "WiiDrop is a Wii U homebrew app (Aroma) that downloads Wii and GameCube backups you made from your own discs and installs them for USB Loader GX, WiiFlow and Nintendont. No PC conversions needed.\\n\\nList direct links to your dumps (on your own server, NAS or cloud storage) in links.txt on the SD card. Pick a game, press A, and WiiDrop downloads, converts and installs it.\\n\\n- .wbfs, .iso, .rvz, .zip and .7z\\n- Installs to SD or FAT32 USB (USB lightly tested)\\n- Cover art, built-in Metacritic scores (via RAWG)\\n- Queue, resume, search, favorites, self-updates\\n\\nExpect about 1 MB/s downloads, plus ~20 minutes when a game needs rebuilding.\\n\\nNot for piracy: WiiDrop includes no games, no links and no way to find them. It only downloads from links you add yourself, for backups of games you own. Free and open source (GPL-3.0). Not affiliated with Nintendo.\\n\\nAI use: Mostly AI-generated. AI also used for: icon/banner art, description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        }
+    ],
+    "changelog": ""
+}
