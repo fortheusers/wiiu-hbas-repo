@@ -4,7 +4,7 @@
         "title": "Maelle",
         "author": "michyprima",
         "category": "emu",
-        "version": "1.2",
+        "version": "2.0",
         "url": "https://github.com/michyprima/Maelle",
         "license": "GPLv3",
         "description": "A fast and feature rich DS emulator",
@@ -20,10 +20,10 @@
             "url": "screen.png"
         },
         {
-            "url": "https://github.com/michyprima/Maelle/releases/download/v1.2/maelle.wuhb",
+            "url": "https://github.com/michyprima/Maelle/releases/download/v2.0/maelle.wuhb",
             "type": "update",
             "dest": "/wiiu/apps/Maelle/maelle.wuhb"
         }
     ],
-    "changelog": ""
+    "changelog": "UX enhancements, save sync, cheats, per-game settings, speed enhancements, specific game bug fixes"
 }
