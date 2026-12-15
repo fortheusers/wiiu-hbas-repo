@@ -1,0 +1,24 @@
+{
+    "package": "rensyshidPassthrough",
+    "info": {
+        "title": "re_nsyshid  Passthrough",
+        "author": "Random_Gamer_W",
+        "category": "tool",
+        "version": "1.0.0",
+        "url": "https://github.com/Randomgamerw/re_nsyshid-skylanders-portal-passthrough",
+        "license": "GPLv2",
+        "description": "Real Skylanders portal passthrough",
+        "details": "Wii U Aroma plugin for Skylanders. A fork of re_nsyshid by deReeperJosh (portal emulation from figure dumps) that adds:\\n\\n- Physical portal passthrough: use a real, wired Skylanders portal as a live figure reader. Place a figure on it and it appears in-game; lift it and it's gone. .sky dumps still work in other slots.\\n\\n- Figure Replacer: scan a figure, then map it to a different .sky so the game loads that instead. The physical toy is never written to.\\n\\nToggle everything in the plugin menu (L + Down + Minus). Writing saves back to physical figures is off by default and UID-verified. Don't install alongside the stock re_nsyshid.wps.\\n\\nTurn the plugin (or at least passthrough) off before playing non-Skylanders games.\\n\\nTested on Wii U with Trap Team and a wired SuperChargers portal. Made with AI assistance. Not affiliated with Activision. GPLv2.\\n\\nAI use: AI-generated, not reviewed line by line. AI also used for: icon/banner art, description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        }
+    ],
+    "changelog": ""
+}
