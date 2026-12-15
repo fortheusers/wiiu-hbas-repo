@@ -1,0 +1,29 @@
+{
+    "package": "RevivetendoInstaller",
+    "info": {
+        "title": "Revivetendo Installer",
+        "author": "Nico Christmann",
+        "category": "aroma",
+        "version": "5.1.0",
+        "url": "https://github.com/Happynico7504/Inkay-Switcher",
+        "license": "MIT",
+        "description": "Installer/Updater for Revivetendo",
+        "details": "Switch between Pretendo, Revivetendo, Ros\u00e9verse and more networks straight from your Wii U, no other device required!\\n\\nPretendo Website: https://pretendo.network\\n\\nProject Ros\u00e9 Website: https://projectrose.cafe\\n\\nRevivetendo Website: https://revivetendo.nicochristmann.net\\n\\nAI use: Co-written with AI. AI also used for: icon/banner art."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/Happynico7504/Inkay-Switcher/releases/download/v5.1.0/revivetendo_installer.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/RevivetendoInstaller/revivetendo_installer.wuhb"
+        }
+    ],
+    "changelog": ""
+}
