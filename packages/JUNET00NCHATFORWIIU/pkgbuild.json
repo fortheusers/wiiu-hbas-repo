@@ -1,0 +1,29 @@
+{
+    "package": "JUNET00NCHATFORWIIU",
+    "info": {
+        "title": "JUNET00N CHAT FOR WII U",
+        "author": "M00NTHEGOAT (GITHUB)",
+        "category": "tool",
+        "version": "JUNET00NCHAT",
+        "url": "https://github.com/m00nthegoat/JUNET00N-CHAT-A-WII-U-MOD-FOR-PRETENDO-",
+        "license": "n/a",
+        "description": "this is a cailling app",
+        "details": "I was sad because mii verse and Wii U Chat in Nov 7 2017 so I make this MEET JUNET00N CHAT\\n\\nAI use: Human-written."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/m00nthegoat/JUNET00N-CHAT-A-WII-U-MOD-FOR-PRETENDO-/releases/download/JUNET00NCHAT/JUNET00N_CHAT.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/JUNET00NCHATFORWIIU/JUNET00N_CHAT.wuhb"
+        }
+    ],
+    "changelog": ""
+}
