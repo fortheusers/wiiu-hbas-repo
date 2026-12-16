@@ -1,0 +1,40 @@
+{
+    "package": "Glimmerdeep",
+    "info": {
+        "title": "Glimmerdeep",
+        "author": "faqro",
+        "category": "game",
+        "version": "1.10.2r1",
+        "url": "https://github.com/faqro/glimmerdeep-wiiu",
+        "license": "n/a",
+        "description": "Descend into a 16-bit action roguelike!",
+        "details": "Descend into Glimmerdeep, a 16-bit cozy action roguelike! Battle eldritch foes, solve ancient room puzzles, and collect whimsical weapons and relics across 7 procedural floors. Play solo, in 4-player online co-op, or shared-screen local co-op with full controller support.\\n\\nAI use: AI-assisted. AI also used for: description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/faqro/glimmerdeep-wiiu/releases/download/v1.10.2r1/glimmerdeep-wiiu.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/Glimmerdeep/glimmerdeep-wiiu.wuhb"
+        },
+        {
+            "url": "https://github.com/faqro/glimmerdeep-wiiu/releases/download/v1.10.2r1/glimmerdeep-wiiu.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": ""
+}
