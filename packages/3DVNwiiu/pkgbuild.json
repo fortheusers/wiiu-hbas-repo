@@ -1,0 +1,51 @@
+{
+    "package": "3DVNwiiu",
+    "info": {
+        "title": "3DVN-wiiu",
+        "author": "davidgith1",
+        "category": "game",
+        "version": "1.2.0",
+        "url": "https://github.com/davidgith1/3DVN-wiiu",
+        "license": "n/a",
+        "description": "Visual Novel reader for Wii U",
+        "details": "Visual Novel reader that reads converted novels. See github page for converter scripts and instructions.\\nhttps://github.com/davidgith1/3DVN-wiiu\\n\\nBased on 3DVN for the 3ds: https://github.com/baxoik/3DVN\\n\\nAI use: Mostly AI-generated."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/davidgith1/3DVN-wiiu/releases/download/v1.2.0/3dvn-psp-1.2.0.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "url": "https://github.com/davidgith1/3DVN-wiiu/releases/download/v1.2.0/3dvn-wiiu-1.2.0-hbl.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "url": "https://github.com/davidgith1/3DVN-wiiu/releases/download/v1.2.0/3dvn-wiiu-1.2.0.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/3DVNwiiu/3dvn-wiiu-1.2.0.wuhb"
+        }
+    ],
+    "changelog": ""
+}
