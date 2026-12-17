@@ -1,0 +1,24 @@
+{
+    "package": "RetroarchAroma",
+    "info": {
+        "title": "Retroarch (Aroma)",
+        "author": "vbarros22",
+        "category": "emu",
+        "version": "0.4",
+        "url": "https://github.com/vbarros22/RetroArch",
+        "license": "GPLv3",
+        "description": "Retroarch for Wii U (Aroma)",
+        "details": "\\nOpen-source and free cross-platform front-end of the libretro API for videogame emulators, game engines, media players and other applications, handled as cores by the Front-end.\\n\\nAI use: AI-assisted."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        }
+    ],
+    "changelog": ""
+}
