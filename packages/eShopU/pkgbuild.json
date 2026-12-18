@@ -1,0 +1,35 @@
+{
+    "package": "eShopU",
+    "info": {
+        "title": "eShop-U",
+        "author": "eithancrea",
+        "category": "aroma",
+        "version": "1.2.0",
+        "url": "https://github.com/eithancrea-true/eshop-u",
+        "license": "GPLv3",
+        "description": "Wii U eShop Revival with Homebrew",
+        "details": "The Wii U's own Nintendo eShop applet, reopened with your own content: homebrew apps and plugins, your installed games, news and reviews, with the look of the original store.\\n\\nUnofficial project, not affiliated with Nintendo. It does not sell or download commercial games; purchases use a simulated balance.\\n\\nWhat it does\\nOpens the native eShop applet (through Pretendo) and shows the eShop-U store instead of the error.\\nHomebrew: your store's apps (.wuhb, .rpx) and Aroma plugins (.wps), plus the Homebrew App Store list. They install straight to the SD card.\\nHomebrew channels (WUP): installed to the console memory or a USB drive. Commercial title IDs are refused.\\nYour installed games: versions, updates, DLC and size.\\nWara Wara Plaza's \"Nintendo eShop\" button opens the program's page.\\nReviews, wish list, activity, a simulated balance, background music, and 8 languages.\\nDefault store at http://eshop-u.surge.sh, ready with no setup, plus global apps and news for every user.\\n\\nAI use: Mostly AI-generated."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/eithancrea-true/eshop-u/releases/download/v1.2.0/eshop-u-server-1.2.0.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": "Stable reopening: opening the eShop a second time no longer freezes on the Wii U loading screen or loads forever (error 111-1007).\\nThe plugin now learns that the eShop closed from the Wii U Menu getting the screen back, instead of guessing from the files the eShop opens.\\nEverything left over from a closed eShop (threads, connections) is forgotten, never waited for.\\nNo SD card writes from inside the eShop: logs stay in memory and the Wii U Menu saves them after the eShop closes. The menu also reads eshop-u.ini and picks the music.\\nSame address every time: the store page always loads from http://127.0.0.1/ (port 80).\\nSelf-repair: if the store page connects and no local server is running, the plugin starts one on the spot.\\nClean close: the local server stops before the eShop shuts down its network; downloads stop between chunks.\\nNews alert: the GamePad HOME light blinks for a few seconds when global news arrives, then turns off. The check pauses while the eShop is open."
+}
