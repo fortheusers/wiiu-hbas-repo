@@ -1,0 +1,24 @@
+{
+    "package": "EagleBoundOnline",
+    "info": {
+        "title": "EagleBound Online",
+        "author": "solidport",
+        "category": "game",
+        "version": "0.9.67",
+        "url": "https://gitlab.com/solidport/eaglebound-online",
+        "license": "n/a",
+        "description": "EarthBound online recompilation engine",
+        "details": "EagleBound Online is a fan-made native recompilation engine for EarthBound (MOTHER 2), born on the Wii U, with quality-of-life upgrades and a cross-play MMO engine built in. There's no emulator: the game's own code is recompiled straight from your EarthBound (USA) ROM backup into real native code that runs at a smooth 60 fps.\\n\\n\ud83c\udf10 Online with friends\\nCross-play: up to 16 players in the same Eagleland across Wii U, Windows, Linux and Android.\\nSee each other in the overworld (2D and 3D), with name tags. Click or tap a player to see their page.\\nChat, trade goods and money, and send daily gifts.\\nLive announcements in the chat for rare and legendary item finds, level-ups and boss wins.\\nBoss rematches to take on with friends.\\nEasy hosting: an internet game list to find or host games, LAN play, and relay rooms so friends can join even when your router's ports are closed. Connections are encrypted.\\n\\nAnd many more quality of life improvements to list!\\n\\nAI use: Co-written with AI. AI also used for: icon/banner art."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        }
+    ],
+    "changelog": ""
+}
