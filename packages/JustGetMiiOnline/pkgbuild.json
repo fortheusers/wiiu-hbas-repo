@@ -1,0 +1,24 @@
+{
+    "package": "JustGetMiiOnline",
+    "info": {
+        "title": "JustGetMiiOnline",
+        "author": "mibelofc",
+        "category": "tool",
+        "version": "1.0.5",
+        "url": "https://github.com/handyandy87/JustGetMiiOnline",
+        "license": "n/a",
+        "description": "An Aroma plugin of Pretendo",
+        "details": "An Aroma plugin that lets you pick which network server (Protarium or Pretendo) your Wii U connects to for games, which Miiverse service (Protaverse, Juxt or Rose) it talks to, and which network serves SpotPass data. Allows you to patch YouTube to load the 2012, 2013, and 2016 versions of the app, too.\\n\\nAI use: Human-written."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        }
+    ],
+    "changelog": ""
+}
