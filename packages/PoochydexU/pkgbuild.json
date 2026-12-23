@@ -1,0 +1,29 @@
+{
+    "package": "PoochydexU",
+    "info": {
+        "title": "Poochydex U",
+        "author": "Poochy",
+        "category": "aroma",
+        "version": "0.1.0",
+        "url": "https://github.com/BastianSandovalUwU/Poochydex-U",
+        "license": "MIT",
+        "description": "App de pokedex para wii u",
+        "details": "Poochydex U is a native Pok\u00e9dex for the Wii U, with all 1025 Pok\u00e9mon and their Alolan, Galarian, Hisuian, Paldean, Gigantamax and Mega forms.\\n\\n- Browse the list on the GamePad while the TV shows the selected Pok\u00e9mon.\\n- See normal and shiny models, types, abilities, stats, Pok\u00e9dex entries and evolution families.\\n- Filter by generation and by form.\\n- Use the touchscreen, the GamePad, or a Wiimote, Classic or Pro Controller.\\n- Switch between English and Spanish at any time with the + button. It starts in Spanish.\\n\\nIt needs an internet connection and the correct date and time on the console. What you have already seen is saved on the SD card and works offline.\\n\\nRequires Aroma. Data and part of the images from Pok\u00e9API.\\n\\nNon-commercial fan project, not affiliated with Nintendo, Game Freak or The Pok\u00e9mon Company.\\n\\nAI use: Mostly AI-generated. AI also used for: icon/banner art, description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/BastianSandovalUwU/Poochydex-U/releases/download/v0.1.0/poochydex_u.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/PoochydexU/poochydex_u.wuhb"
+        }
+    ],
+    "changelog": "0.1.0: First public version."
+}
