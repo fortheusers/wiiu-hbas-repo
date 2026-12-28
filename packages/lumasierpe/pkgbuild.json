@@ -1,0 +1,24 @@
+{
+    "package": "lumasierpe",
+    "info": {
+        "title": "lumasierpe",
+        "author": "iker flores",
+        "category": "game",
+        "version": "0.5",
+        "url": "https://github.com/ikerfloresramirez0-ui/LumaSierpe-0.5.git",
+        "license": "n/a",
+        "description": "An original snake survival game for Wii",
+        "details": "LumaSierpe is an original offline snake survival game created for Wii U.\\n\\nExplore colorful visual maps, collect food, grow your snake and compete against up to 30 AI-controlled bots, each with different behaviors and personalities.\\n\\nFeatures:\\n\u2022 30 AI bots\\n\u2022 Custom snake creator with RGB colors, patterns and accessories\\n\u2022 Multiple original skins\\n\u2022 5 original music themes and sound effects\\n\u2022 5 visual maps\\n\u2022 Player name and saved customization\\n\u2022 GamePad and Wii U Pro Controller support\\n\u2022 Original artwork and interface\\n\\nMade for Wii U homebrew.\\n\\nChangelog v0.5:\\n- Added 30 bots with different personalities.\\n- Added snake creator and save slots.\\n- Added 2 original skins.\\n- Added 5 original music themes.\\n- Added 5 visual maps.\\n- Added new logo, mascot and artwork.\\n- Added SD card preference saving.\\n\\nAI use: AI-assisted. AI also used for: icon/banner art."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        }
+    ],
+    "changelog": ""
+}
