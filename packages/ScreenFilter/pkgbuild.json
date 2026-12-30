@@ -1,0 +1,24 @@
+{
+    "package": "ScreenFilter",
+    "info": {
+        "title": "Screen Filter",
+        "author": "WildGian",
+        "category": "aroma",
+        "version": "1.0.0",
+        "url": "https://github.com/WildGian/WiiU-ScreenFilter",
+        "license": "GPLv3",
+        "description": "Custom TV and GamePad color filters",
+        "details": "Screen Filter is an optimized Aroma plugin for Wii U that allows independent color customization of the TV and GamePad.\\n\\nFeatures:\\n- Adjustable saturation, contrast, gamma, brightness and black level.\\n- Saturation control from grayscale to vivid colors.\\n- Four reversible OLED-inspired Enhanced GamePad presets.\\n- Automatic preservation and restoration of personal settings.\\n- Optimized GPU rendering and synchronization.\\n- Optional performance diagnostics.\\n- Persistent settings across console restarts.\\n- Native Aroma configuration menu.\\n\\nNo intentional resolution reduction, frame skipping or GPU overclocking required.\\n\\nOpen the Aroma configuration menu with L + D-Pad Down + Minus to customize your displays.\\n\\nTested on real Wii U hardware. Requires Aroma.\\n\\nAI use: Mostly AI-generated. AI also used for: icon/banner art, description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        }
+    ],
+    "changelog": "First official release (v1.0.0).\\n\\nIncludes independent TV and GamePad color adjustments, four reversible Enhanced GamePad presets, optimized rendering, optional diagnostics, persistent settings and the final configuration menu."
+}
