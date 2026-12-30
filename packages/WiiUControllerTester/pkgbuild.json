@@ -1,0 +1,29 @@
+{
+    "package": "WiiUControllerTester",
+    "info": {
+        "title": "Wii U Controller Tester",
+        "author": "cassiojsl",
+        "category": "aroma",
+        "version": "1.0.0",
+        "url": "https://github.com/cassiojsl/Wii-U-Controller-Tester",
+        "license": "GPLv3",
+        "description": "Wii U controller tester",
+        "details": "A Wii U controller tester, designed specifically for the Aroma environment.\\n\\nAI use: AI-assisted."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/cassiojsl/Wii-U-Controller-Tester/releases/download/v1.0.0/WiiUControllerTester.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/WiiUControllerTester/WiiUControllerTester.wuhb"
+        }
+    ],
+    "changelog": ""
+}
