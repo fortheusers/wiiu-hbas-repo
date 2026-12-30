@@ -1,0 +1,29 @@
+{
+    "package": "GenesisPlusGXULTIMATE",
+    "info": {
+        "title": "Genesis Plus GX ULTIMATE",
+        "author": "cassiojsl",
+        "category": "emu",
+        "version": "wiiu-v1.2.0",
+        "url": "https://github.com/cassiojsl/Genesis-Plus-GX-ULTIMATE-for-Wii-U",
+        "license": "n/a",
+        "description": "Sega 8/16/32-bit emulator",
+        "details": "Genesis Plus GX ULTIMATE for Wii U, an enhanced emulator of classic Sega consoles \u2014 including support for the Sega 32X \u2014 natively adapted for the Nintendo Wii U.\\n\\nAI use: Co-written with AI."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/cassiojsl/Genesis-Plus-GX-ULTIMATE-for-Wii-U/releases/download/wiiu-v1.2.0/genplus_wiiu.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/GenesisPlusGXULTIMATE/genplus_wiiu.wuhb"
+        }
+    ],
+    "changelog": ""
+}
