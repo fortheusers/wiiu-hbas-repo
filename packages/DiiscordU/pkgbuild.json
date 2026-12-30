@@ -1,0 +1,35 @@
+{
+    "package": "DiiscordU",
+    "info": {
+        "title": "DiiscordU",
+        "author": "antu2010",
+        "category": "_misc",
+        "version": "1.1.0-beta",
+        "url": "https://github.com/antu2010/DiiscordU/",
+        "license": "GPLv3",
+        "description": "Experimental Discord client for Wii U",
+        "details": "DiiscordU is an unofficial Discord client for the Wii U with a desktop style interface on the GamePad and a TV view for chat, calls, or full-screen screen shares.\\n\\nFeatures:\\n- Browse servers, DMs, and group chats with Discord Markdown, reactions, embeds, and Twemoji\\n- Upload Wii U screenshots or GamePad camera photos directly to chat\\n- Join DM and server voice calls with per-person volume mixer and Discord encryption\\n- Watch up to 3 cameras or 1 screen share via Wii U H.264 hardware decoding, and send your GamePad camera feed\\n- Optional DiiscordU-Voice Aroma plugin (included but disabled by default) for in-game voice calls via AudioBridge and notifications \\n- QR, token(and token.txt), and email/password login with OTP-encrypted token storage\\n- Dark, OLED, and Light themes, custom colors, backgrounds, and optional built-in \"plugins\"\\n\\nAi generated the code i tested it\\n\\nWARNING: Unofficial clients violate Discord's ToS and accounts can be banned. Use a throw-away account only.\\n\\n\\nAI use: Mostly AI-generated."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/antu2010/DiiscordU/releases/download/v1.1.0-beta/DiiscordU-1.1.0-beta.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": ""
+}
