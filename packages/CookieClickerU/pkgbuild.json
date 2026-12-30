@@ -1,0 +1,29 @@
+{
+    "package": "CookieClickerU",
+    "info": {
+        "title": "Cookie Clicker U",
+        "author": "TheRealZhenPlaz",
+        "category": "aroma",
+        "version": "1.0.0",
+        "url": "https://github.com/isabellewastaken/cookie-clicker-u/",
+        "license": "MIT",
+        "description": "Click cookies on your gamepad!",
+        "details": "A port of Cookie Clicker v1.0403 to the Wii U. Features pretty much everything from the original version.\\n\\nAI use: Co-written with AI."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/isabellewastaken/cookie-clicker-u/releases/download/1.0.0/CookieClickerWiiU.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/CookieClickerU/CookieClickerWiiU.wuhb"
+        }
+    ],
+    "changelog": ""
+}
