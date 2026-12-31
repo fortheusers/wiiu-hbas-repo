@@ -1,0 +1,57 @@
+{
+    "package": "FeedWega",
+    "info": {
+        "title": "Feed Wega",
+        "author": "Snakey",
+        "category": "game",
+        "version": "1.4.7",
+        "url": "https://github.com/snakeyfr/feed-wega",
+        "license": "All Rights Reserved",
+        "description": "Feed Wega in an online 3D facility",
+        "details": "A goofy horror job, inspired by the Roblox game Feed Maltigi. Wega is hungry and you have a crate: haul food, water and ice around a 3D facility, run the control panel, and hide when Maltigi raids.\\n\\nPlay alone, or online with up to 20 per server, together with people on DS, 3DS, Wii and PSP. Voice chat, friends, levels and leaderboards. The map is on the GamePad.\\n\\nNeeds Aroma. The public source is the client only; the server is not included, and the code is not licensed for reuse.\\n\\nAI use: AI-generated, not reviewed line by line. AI also used for: icon/banner art, description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/snakeyfr/feed-wega/releases/download/v1.4.7/feed_wega_psp.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "url": "https://github.com/snakeyfr/feed-wega/releases/download/v1.4.7/feed_wega_wii.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "url": "https://github.com/snakeyfr/feed-wega/releases/download/v1.4.7/feed_wega_wiiu.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": ""
+}
