@@ -1,0 +1,24 @@
+{
+    "package": "ProtaRPC",
+    "info": {
+        "title": "ProtaRPC",
+        "author": "Protarium Network",
+        "category": "aroma",
+        "version": "1.7.0",
+        "url": "https://github.com/Protarium-Network/ProtaRPC",
+        "license": "GPLv2",
+        "description": "how your Wii U activity on Discord",
+        "details": "ProtaRPC shows what you are doing on your Wii U as your Discord status, with the name and icon. No PC is needed.\\n\\nIt works for:\\n- Wii U games and homebrew\\n- Miiverse, Friend List, Nintendo eShop, Internet Browser, Notifications and Download Management\\n- Wii and GameCube games on the Wii U Menu\\n- Homebrew and Virtual Console games in Wii mode\\n\\nRemove other plugins that send your Wii U status to Discord.  The plugin sends what you are playing to the ProtaRPC server, which is open source too.\\n\\nNot affiliated with Nintendo or Discord.\\n\\nAI use: AI-assisted. AI also used for: icon/banner art, description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        }
+    ],
+    "changelog": "v1.7.0\\n- Shows what you do in Miiverse, Friend List, Nintendo eShop, Internet Browser, Notifications and Download Management\\n- Shows Virtual Console and other games started from the Wii Menu"
+}
