@@ -1,0 +1,40 @@
+{
+    "package": "SpotifyConnectU",
+    "info": {
+        "title": "Spotify ConnectU",
+        "author": "handyandy87",
+        "category": "aroma",
+        "version": "0.2.2",
+        "url": "https://github.com/handyandy87/Spotify-ConnectU",
+        "license": "GPLv3",
+        "description": "Play Spotify on your TV and GamePad",
+        "details": "Spotify ConnectU turns your Wii U into a speaker in Spotify's device list. Pick it on your phone, and the music plays on both the TV and the GamePad.\\n\\n- Songs, podcasts and audiobooks\\n- Browse your library, search and edit the queue on the console\\n- Lyrics in time with the song\\n- Move playback to and from your other devices\\n- Sleep timer and screensaver\\n\\nNeeds Aroma, a network connection and Spotify Premium. Your phone has to be on the same network the first time.\\n\\nIndependent project, not affiliated with or endorsed by Spotify AB.\\n\\nAI use: Co-written with AI."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/handyandy87/Spotify-ConnectU/releases/download/v0.2.2/licenses.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "url": "https://github.com/handyandy87/Spotify-ConnectU/releases/download/v0.2.2/SpotifyConnectU-v0.2.2.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/SpotifyConnectU/SpotifyConnectU-v0.2.2.wuhb"
+        }
+    ],
+    "changelog": ""
+}
