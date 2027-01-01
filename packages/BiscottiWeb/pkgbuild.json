@@ -1,0 +1,40 @@
+{
+    "package": "BiscottiWeb",
+    "info": {
+        "title": "Biscotti Web",
+        "author": "handyandy87",
+        "category": "aroma",
+        "version": "0.2.2",
+        "url": "https://github.com/handyandy87/BiscottiWeb",
+        "license": "GPLv3",
+        "description": "Web browser with tabs, video, captions",
+        "details": "Biscotti Web is a web browser for the Wii U. It looks and works like the console's own Internet Browser, but runs on a newer engine.\\n\\n- Up to six tabs, bookmarks and history\\n- Video in the page or full screen, with captions\\n- Saved passwords, ad blocking and proxy support\\n- Separate data for each Wii U user\\n- GamePad, Wii Remote and Pro Controller\\n\\nNeeds Aroma, a network connection, and the console's Internet Browser still installed, because Biscotti Web gets its look from there. The first start takes longer than later ones.\\n\\nAI use: Co-written with AI."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/handyandy87/BiscottiWeb/releases/download/v0.2.2/BiscottiWeb-v0.2.2.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/BiscottiWeb/BiscottiWeb-v0.2.2.wuhb"
+        },
+        {
+            "url": "https://github.com/handyandy87/BiscottiWeb/releases/download/v0.2.2/licenses.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": ""
+}
