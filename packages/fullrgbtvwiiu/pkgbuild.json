@@ -1,0 +1,35 @@
+{
+    "package": "fullrgbtvwiiu",
+    "info": {
+        "title": "full-rgb-tv-wiiu",
+        "author": "Masana1",
+        "category": "aroma",
+        "version": "1.0.0",
+        "url": "https://github.com/Masana1/full-rgb-tv-wiiu",
+        "license": "GPLv3",
+        "description": "A WUPS plugin for Wii U to force Full RG",
+        "details": "A native WUPS plugin for Nintendo Wii U (Aroma) that locks true 24-bit Full Range RGB (0\u2013255) HDMI output at the hardware driver level in Wii U mode and provides a dynamic on-the-fly video mode switcher (integrating the extended modes from wiiu-video-mode-changer), paired with a companion evWii-mod plugin and custom 68HC11 OpenDMCUFirm firmwares bringing true 24-bit Full RGB (0\u2013255) and clean progressive 240p/288p to vWii mode.\\n\\nAI use: Co-written with AI. AI also used for: icon/banner art, description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/Masana1/full-rgb-tv-wiiu/releases/download/v1.0.0/evWii-mod-and-OpenDMCUFirm-source.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": "Improved the Wii U and vWii's HDMI output by ensuring full RGB color range (0\u2013255), prevented unnecessary resolution changes and improved HDMI stability. It also enables progressive 240p/288p output over HDMI in vWii mode now instead of forcing interlaced 480i/576i."
+}
