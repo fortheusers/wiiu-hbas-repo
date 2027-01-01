@@ -1,0 +1,40 @@
+{
+    "package": "LitefinU",
+    "info": {
+        "title": "LitefinU",
+        "author": "handyandy87",
+        "category": "aroma",
+        "version": "0.2.2",
+        "url": "https://github.com/handyandy87/LitefinU",
+        "license": "GPLv3",
+        "description": "Watch your Jellyfin library on the Wii U",
+        "details": "LitefinU is a Jellyfin app for the Wii U. It runs Litefin, MoazSalem's Jellyfin client for TVs, on the console.\\n\\n- Movies, shows and Live TV on the TV, with the same picture on the GamePad\\n- Finds Jellyfin servers on your network\\n- Picks up where you left off on any device\\n- SyncPlay and YouTube trailers\\n- Buttons, touch, Wii Remote and Pro Controller\\n\\nNeeds Aroma, a network connection, and a Jellyfin server with an account on it. The first start takes longer than later ones.\\n\\nAI use: Co-written with AI."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/handyandy87/LitefinU/releases/download/v0.2.2/licenses.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "url": "https://github.com/handyandy87/LitefinU/releases/download/v0.2.2/LitefinU-v0.2.2.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/LitefinU/LitefinU-v0.2.2.wuhb"
+        }
+    ],
+    "changelog": ""
+}
