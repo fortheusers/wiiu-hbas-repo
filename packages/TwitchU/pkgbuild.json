@@ -1,0 +1,40 @@
+{
+    "package": "TwitchU",
+    "info": {
+        "title": "TwitchU",
+        "author": "handyandy87",
+        "category": "aroma",
+        "version": "0.2.2",
+        "url": "https://github.com/handyandy87/TwitchU",
+        "license": "GPLv3",
+        "description": "Watch Twitch and chat from the GamePad",
+        "details": "TwitchU brings Twitch to the Wii U. It runs Twitch's own TV app and plays streams with the console's video decoder.\\n\\n- Live channels, videos and clips on the TV, with the same picture on the GamePad\\n- Chat screen and emote picker on the GamePad\\n- Sign in with a code on your phone or computer\\n- GamePad, Wii Remote, Pro Controller and Classic Controller\\n\\nNeeds Aroma and a network connection. You only need a Twitch account to chat.\\n\\nTwitchU loads the app's interface from my server, so it won't work if that server is down, and using it means trusting the server as well as the app. Sign-in, chat and video go straight to Twitch. The README has the details.\\n\\nAI use: Co-written with AI."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/handyandy87/TwitchU/releases/download/v0.2.2/licenses.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "url": "https://github.com/handyandy87/TwitchU/releases/download/v0.2.2/TwitchU-v0.2.2.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/TwitchU/TwitchU-v0.2.2.wuhb"
+        }
+    ],
+    "changelog": ""
+}
