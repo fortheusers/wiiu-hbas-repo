@@ -1,0 +1,24 @@
+{
+    "package": "Scrake",
+    "info": {
+        "title": "Scrake",
+        "author": "Absolut Scrake",
+        "category": "game",
+        "version": "1.0.0",
+        "url": "https://drive.google.com/drive/folders/1VRAdKC2vqedeMD9EA4pSABHnjMh-vMcO",
+        "license": "n/a",
+        "description": "Arcade action, reflexes, and challenges!",
+        "details": "Welcome to SCRAKE, an arcade game where reflexes, precision, and concentration are key!\\n\\nTake control of your orb, collect the items along your path, and avoid touching the boundaries. Every run is a chance to improve, stay in control, and beat your high score.\\n\\nLooking for a different challenge? Enter Level Mode and make your way through its challenges.\\n\\nMake the game your own with cosmetics: change the look of your orb, the items you collect, and the backgrounds. Themes can also change with the seasons. At Christmas, for example, regular collectibles can be replaced with festive ornaments and other seasonal items.\\n\\nSCRAKE puts your reflexes, observation, hand-eye coordination, and anticipation to the test. Play at your own pace, discover new styles, and see how far you can go!\\n\\nJump in, take on the challenge, and beat your best score!\\n\\nAI use: Co-written with AI. AI also used for: icon/banner art, description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        }
+    ],
+    "changelog": ""
+}
