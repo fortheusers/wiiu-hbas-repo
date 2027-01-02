@@ -1,0 +1,46 @@
+{
+    "package": "GodModeU",
+    "info": {
+        "title": "GodModeU",
+        "author": "quatric & cmyksoda",
+        "category": "tool",
+        "version": "0.9.1",
+        "url": "https://github.com/quatric/GodModeU",
+        "license": "GPLv3",
+        "description": "GodMode9-style file manager for the Wii.",
+        "details": "A text-mode file manager for the Wii U, in the style of GodMode9. You get a text grid on the TV, a cursor and a lot of power: copy, cut, paste and delete files between every drive the Wii U can mount, see how full each one is, and (only if you really mean it) change the protected storage.\\n\\nAI use: Mostly AI-generated. AI also used for: icon/banner art, description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/quatric/GodModeU/releases/download/v0.9.1/GodModeU-WUP.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "url": "https://github.com/quatric/GodModeU/releases/download/v0.9.1/GodModeU.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": ""
+}
