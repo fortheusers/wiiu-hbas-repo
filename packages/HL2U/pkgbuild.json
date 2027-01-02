@@ -1,0 +1,46 @@
+{
+    "package": "HL2U",
+    "info": {
+        "title": "HL2U",
+        "author": "Jakershaker13",
+        "category": "game",
+        "version": "1.2",
+        "url": "https://github.com/jakershaker1/HL2U",
+        "license": "n/a",
+        "description": "Port of Half Life 2 to the Wii U",
+        "details": "Port of Half Life 2 to the Wii U. \\nTo play, put the hl2 and platform folders in sd:/wiiu/hl2u\\nYOU MUST USE steam_legacy BRANCH\\n\\nsupports gamepad as well as KB+M\\n\\nAI use: AI-generated, not reviewed line by line."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/jakershaker1/HL2U/releases/download/v1.2/HL2U-v1.2-wiiu.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "url": "https://github.com/jakershaker1/HL2U/releases/download/v1.2/HL2U-v1.2-wup.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": ""
+}
