@@ -1,0 +1,29 @@
+{
+    "package": "WiiUPaint",
+    "info": {
+        "title": "Wii U Paint",
+        "author": "N64Player",
+        "category": "tool",
+        "version": "1.2",
+        "url": "https://github.com/N64Player/Wii-U-Paint",
+        "license": "n/a",
+        "description": "Simple Wii U drawing app For Aroma",
+        "details": "Touchscreen / Stylus: Draw on the canvas or use toolbar buttons and sliders\\n\\nA: Cycle to next color\\n\\nB: Cycle to previous color\\n\\nL: Switch between Pen and Fill tools\\n\\n(Plus): Open or close the custom RGB color editor\\n\\nY: Decrease brush size\\n\\nX: Increase brush size\\n\\nZL: Undo\\n\\nZR: Save drawing as a PNG\\n\\n(Minus): Clear the canvas (undoable)\\n(PNG saves too: sd:/wiiu/paint)\\n\\nAI use: AI-generated, not reviewed line by line."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/N64Player/Wii-U-Paint/releases/download/v1.2/Wii-U-Paint.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/WiiUPaint/Wii-U-Paint.wuhb"
+        }
+    ],
+    "changelog": ""
+}
