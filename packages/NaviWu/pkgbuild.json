@@ -1,0 +1,29 @@
+{
+    "package": "NaviWu",
+    "info": {
+        "title": "NaviWu",
+        "author": "jrodriiguezg",
+        "category": "_misc",
+        "version": "0.1.0",
+        "url": "https://github.com/jrodriiguezg/naviwu",
+        "license": "GPLv3",
+        "description": "Lightweight Navidrome & Subsonic music s",
+        "details": "NaviWU is a lightweight Navidrome and Subsonic/OpenSubsonic music streaming client for Nintendo Wii U (Aroma).\\n\\nFeatures:\\n- Background MP3 streaming via /rest/stream (libmpg123 + lock-free ring  buffer) \u2014 starts playing immediately without downloading the full song.\\n- In-app multi-server setup: add, edit, delete, test, and switch server on the console. Stores only Subsonic salt + token (never plaintext passwords) in sd:/wiiu/apps/naviwu/servers.json.\\n- Verified HTTPS using Mozilla's bundled CA store (requires accurate WiiU clock and TLS 1.2).\\n- Browse Artists, Albums, Songs, synced Favorites, Playlists (live refresh), Search, and Queue with Shuffle.\\n- Playing view with 400 px cover art, Up Next queue, and synced (LRC) / plain Lyrics.\\n- Full controller & GamePad touch UI, touch keyboard, English/Spanish, GamePad screen toggle (+), and anti-sleep during playback.\\n\\nAI use: Mostly AI-generated. AI also used for: icon/banner art."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/jrodriiguezg/naviwu/releases/download/v0.1.0/naviwu.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/NaviWu/naviwu.wuhb"
+        }
+    ],
+    "changelog": ""
+}
