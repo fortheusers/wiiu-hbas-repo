@@ -1,0 +1,24 @@
+{
+    "package": "GamePadPaint",
+    "info": {
+        "title": "GamePad Paint",
+        "author": "Oddyseee",
+        "category": "_misc",
+        "version": "1.0.4",
+        "url": "https://github.com/Oddyseeee/GamePadPaint",
+        "license": "MIT",
+        "description": "Unofficial MS Paint but for WiiU",
+        "details": "GamePad Paint is a feature-rich drawing and painting application designed specifically for the Wii U GamePad, inspired by classic desktop painting software.\\n\\nCreate artwork using multiple brushes, adjustable brush sizes, an interactive colour wheel, shape tools, editable text and eight drawing layers. The application also features lasso selection, zooming, custom backgrounds, PNG exporting, editable projects, a built-in gallery and an MP3 music player.\\n\\nEnjoy fullscreen touchscreen drawing with TV mirroring and a glossy Wii U-inspired interface.\\n\\nGamePad Paint is open source under the MIT licence, developed with AI assistance and extensively tested on real Wii U hardware. \\n\\nAI use: AI-generated, not reviewed line by line. AI also used for: icon/banner art, description text."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        }
+    ],
+    "changelog": ""
+}
