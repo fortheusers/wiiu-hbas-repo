@@ -1,0 +1,34 @@
+{
+    "package": "RS2RCafe",
+    "info": {
+        "title": "RS2R-Cafe",
+        "author": "Fran\u00e7 The 3DS Nerd",
+        "category": "game",
+        "version": "Release",
+        "url": "https://github.com/francthe3dsnerd/RS2R-SE",
+        "license": "n/a",
+        "description": "RS2R For Wii U!",
+        "details": "This game is a port of Rabbidinho Stories 2 Revamped to the Nintendo Wii U using Scratch Everywhere.\\n\\nScratch Everywhere by NateXS\\nRabbidinho Stories 2 Revamped by Fran\u00e7 The 3DS Nerd\\n\\nAI use: Human-written."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/francthe3dsnerd/RS2R-SE/releases/download/Release/RS2R-Cafe.rpx",
+            "type": "update",
+            "dest": "/wiiu/apps/RS2RCafe/RS2R-Cafe.rpx"
+        },
+        {
+            "url": "https://github.com/francthe3dsnerd/RS2R-SE/releases/download/Release/RS2R-Cafe.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/RS2RCafe/RS2R-Cafe.wuhb"
+        }
+    ],
+    "changelog": ""
+}
