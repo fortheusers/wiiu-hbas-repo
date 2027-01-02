@@ -1,0 +1,36 @@
+{
+    "package": "Tucuxi",
+    "info": {
+        "title": "Tucuxi",
+        "author": "Aiden",
+        "category": "emu",
+        "version": "0.6.0",
+        "url": "https://github.com/tucuxi-emu/tucuxi",
+        "license": "GPLv2",
+        "description": "Runs Wii homebrew in Wii U mode (preview)",
+        "details": "Tucuxi runs Wii software in Wii U mode, without vWii. It interprets and recompiles the Wii's PowerPC code and draws through the Wii U's own graphics chip.\\n\\nThis is a preview. Homebrew is what works best: OpenHCL and SuperTux Wii play at about 95% of a Wii's speed. Heavier homebrew such as ClassiCube is slow.\\n\\nCommercial software is experimental. One disc game and a few WiiWare titles have been tried. Those that are playable run at 31 to 53% of full speed, and most titles should be expected not to work. For playing Wii games, use vWii.\\n\\nNot supported yet: Wii MotionPlus, the Classic Controller, more than one player, and some graphics effects.\\n\\nPut homebrew in sd:/wiiu/vm/sd/apps, then open Tucuxi. The package also has a file manager and the LibreShop client. It contains no Nintendo code, keys or games.\\n\\nNeeds Aroma. Wii U GamePad or Wii Remote.\\n\\nAI use: Most of the code is written by AI agents, under a human maintainer who designs, reviews and tests it on a Wii U. AI also used for: icon/banner art.",
+        "binary": "/wiiu/apps/launcher.wuhb"
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/tucuxi-emu/tucuxi/releases/download/v0.6.0/tucuxi-0.6.0.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": "0.6.0\\n- Disc images (ISO, WBFS) and WAD channels start from the menu\\n- The Wii's NAND is one file with checksums\\n- Settings for each title, and a debug overlay\\n- Faster textures and 3D shapes"
+}
