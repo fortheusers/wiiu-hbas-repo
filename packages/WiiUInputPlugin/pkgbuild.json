@@ -1,0 +1,35 @@
+{
+    "package": "WiiUInputPlugin",
+    "info": {
+        "title": "WiiU Input Plugin",
+        "author": "awesome",
+        "category": "aroma",
+        "version": "1.3.0",
+        "url": "https://github.com/Awesome-guyy/WiiUInputPlugin",
+        "license": "MIT",
+        "description": "Use certain Wii U controllers as others!",
+        "details": "WiiU Input Plugin allows you to use certain controllers such as a Classic Controller as a Wii Remote (Sideways), or even the GameCube adapter as a Pro Controller.\\n\\nAI use: AI-generated, not reviewed line by line."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/Awesome-guyy/WiiUInputPlugin/releases/download/1.3.0/WiiUInputPlugin.1.3.0.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": "Added GameCube adapter support!"
+}
