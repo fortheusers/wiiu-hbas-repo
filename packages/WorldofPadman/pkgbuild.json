@@ -1,0 +1,51 @@
+{
+    "package": "WorldofPadman",
+    "info": {
+        "title": "World of Padman",
+        "author": "chrhaeusler",
+        "category": "game",
+        "version": "1.7.0-ports-beta2",
+        "url": "https://github.com/chrhaeusler/worldofpadman",
+        "license": "GPLv2",
+        "description": "unofficial port of World of Padman 1.7.0",
+        "details": "World of Padman (WoP) is a free ioquake3-based first-person shooter where you battle as miniature action figures in giant everyday rooms.\\n\\nOriginal World of Padman assets are not included in this release. Please download the free World of Padman 1.7.0 Unified Zip from worldofpadman.net/download/ and copy all .pk3 archives and .cfg files into: \"sd:/wop/wop/\"\\n\\nSee the README.md for controls, console default settings, and known limitations.\\n\\nAI use: Co-written with AI."
+    },
+    "assets": [
+        {
+            "type": "icon",
+            "url": "icon.png"
+        },
+        {
+            "type": "banner",
+            "url": "screen.png"
+        },
+        {
+            "url": "https://github.com/chrhaeusler/worldofpadman/releases/download/v1.7.0-ports-beta2/wop-1.7.0-beta2-ps5-PPSA99517.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        },
+        {
+            "url": "https://github.com/chrhaeusler/worldofpadman/releases/download/v1.7.0-ports-beta2/wop-1.7.0-beta2-wiiu.wuhb",
+            "type": "update",
+            "dest": "/wiiu/apps/WorldofPadman/wop-1.7.0-beta2-wiiu.wuhb"
+        },
+        {
+            "url": "https://github.com/chrhaeusler/worldofpadman/releases/download/v1.7.0-ports-beta2/wop-1.7.0-beta2-wiiu.zip",
+            "type": "zip",
+            "zip": [
+                {
+                    "path": "/**/*",
+                    "dest": "/",
+                    "type": "update"
+                }
+            ]
+        }
+    ],
+    "changelog": "- Improved framerate\\n- Improved loading times\\n- Reduced mid-match stuttering by staggering bot spawns and loading bot models across multiple frames\\n- Fixed widescreen zoom scope letterbox bars\\n- Fixed missing weapon marker pedestals and light beams\\n- Generated unique per-console qkey / cl_guid values for online multiplayer compatibility"
+}
